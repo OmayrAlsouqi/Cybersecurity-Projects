@@ -1,0 +1,7 @@
+# Table Menu (Format: Item Name, Price)
+Burger, 9.99
+Cheeseburger, 10.99
+Fries, 3.99
+Onion Rings, 4.49
+Milkshake, 6.99
+Chicken Tenders, 8.49

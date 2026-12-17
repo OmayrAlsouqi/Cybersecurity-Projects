@@ -1,0 +1,15 @@
+# Store Inventory (Format: Item Name, Price, AisleNumber, Stock)
+# Aisle 1 - Produce
+Apples, 1.99, 1, 15
+Bananas, 0.79, 1, 20
+Carrots, 1.49, 1, 12
+
+# Aisle 2 - Meats
+Chicken, 7.99, 2, 10
+Steak, 14.99, 2, 6
+Ground Beef, 6.49, 2, 8
+
+# Aisle 3 - Dairy
+Milk, 3.99, 3, 10
+Eggs, 5.99, 3, 12
+Cheese, 4.49, 3, 9
